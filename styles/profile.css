@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(228, 225, 225);
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    background-color: #333;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+
+article {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 0 auto 2rem auto;
+    max-width: 800px;
+    width: 90%;
+}
+
+article h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+article p {
+    margin-bottom: 1rem;
+    color: #444;
+}
+
+form {
+    margin-bottom: 1.5rem;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    background-color: #4a90e2;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#changing_button {
+    display: block;
+    margin: 0 auto 2rem auto;
+    background-color: #28a745;
+}
+
+body > p {
+    max-width: 400px;
+    width: 100%;
+    margin: 1rem auto;
+    padding: 1rem;
+    border-radius: 5px;
+    text-align: center;
+}
+
+#new_email_error,
+#error_email,
+#error_password {
+    color: #4e3c3e;
+    background-color: #f8d7da;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+#change_email,
+#change_password {
+    color: white;
+    background-color: #28a745;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
